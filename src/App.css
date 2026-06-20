@@ -1,0 +1,24 @@
+.toDo
+{
+  
+  background-color: aquamarine;
+  color: blue;
+  
+}
+
+body
+{
+  background-color: rgb(3, 18, 228);
+}
+
+button
+{
+  color: blue;
+  background-color: rgb(194, 143, 143);
+  margin-left: 10px;
+}
+
+li
+{
+  margin: 20px;
+}
